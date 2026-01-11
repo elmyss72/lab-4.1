@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "lab4", "lab4\lab4.vcxproj", "{75DF4EF4-9C67-425D-8E98-237C3BD52645}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Debug|ARM64.Build.0 = Debug|ARM64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Debug|x64.ActiveCfg = Debug|x64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Debug|x64.Build.0 = Debug|x64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Debug|x86.ActiveCfg = Debug|Win32
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Debug|x86.Build.0 = Debug|Win32
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Release|ARM64.ActiveCfg = Release|ARM64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Release|ARM64.Build.0 = Release|ARM64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Release|x64.ActiveCfg = Release|x64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Release|x64.Build.0 = Release|x64
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Release|x86.ActiveCfg = Release|Win32
+		{75DF4EF4-9C67-425D-8E98-237C3BD52645}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9857B26-3CC0-4879-A4E2-9C71B9C9FFD3}
+	EndGlobalSection
+EndGlobal
